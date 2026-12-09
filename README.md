@@ -7,7 +7,7 @@
 The coaching platform for personal trainers, gyms and people who train on their own.
 Workouts, diet, progress, fees and attendance, in one app your clients actually open.
 
-[**Visit gainshook.vercel.app →**](https://gainshook.vercel.app)
+[**Visit gainshook.com →**](https://gainshook.com)
 
 <br />
 
